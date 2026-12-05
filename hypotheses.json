@@ -1,0 +1,399 @@
+{
+ "list": [
+  "Abscesso cerebral",
+  "Abscesso hepático",
+  "Acalasia",
+  "Acidente vascular cerebral hemorrágico",
+  "Acidente vascular cerebral isquêmico",
+  "Acromegalia",
+  "Adenocarcinoma de pâncreas",
+  "Amebíase",
+  "Anemia aplástica",
+  "Anemia falciforme",
+  "Anemia ferropriva",
+  "Anemia megaloblástica",
+  "Aneurisma de aorta abdominal",
+  "Angina instável",
+  "Apendicite aguda",
+  "Arterite de células gigantes",
+  "Artrite reumatoide",
+  "Artrite séptica",
+  "Asma",
+  "Aspergilose pulmonar",
+  "Bloqueio atrioventricular total",
+  "Câncer colorretal",
+  "Câncer de mama",
+  "Câncer de próstata",
+  "Câncer de pulmão",
+  "Câncer de tireoide",
+  "Câncer gástrico",
+  "Carcinoma de células renais",
+  "Carcinoma hepatocelular",
+  "Cardiomiopatia dilatada",
+  "Cardiomiopatia hipertrófica",
+  "Chikungunya",
+  "Cirrose hepática",
+  "Cisticercose",
+  "Cistite aguda",
+  "Colangite aguda",
+  "Colecistite aguda",
+  "Coledocolitíase",
+  "Cólica renal (nefrolitíase)",
+  "Colite pseudomembranosa",
+  "Colite ulcerativa",
+  "Dengue",
+  "Depressão maior",
+  "Dermatomiosite",
+  "Diabetes mellitus tipo 1",
+  "Diabetes mellitus tipo 2",
+  "Dissecção aguda de aorta",
+  "Diverticulite aguda",
+  "Doença celíaca",
+  "Doença de Addison",
+  "Doença de Alzheimer",
+  "Doença de Chagas",
+  "Doença de Crohn",
+  "Doença de Graves",
+  "Doença de Kawasaki",
+  "Doença de Paget óssea",
+  "Doença de Parkinson",
+  "Doença de Wilson",
+  "Doença do refluxo gastroesofágico",
+  "Doença inflamatória pélvica",
+  "Doença pulmonar obstrutiva crônica",
+  "Doença renal policística",
+  "Encefalite herpética",
+  "Endocardite infecciosa",
+  "Endometriose",
+  "Epilepsia",
+  "Escabiose",
+  "Esclerodermia (esclerose sistêmica)",
+  "Esclerose lateral amiotrófica",
+  "Esclerose múltipla",
+  "Esofagite eosinofílica",
+  "Espondilite anquilosante",
+  "Esquistossomose",
+  "Estenose aórtica",
+  "Febre amarela",
+  "Febre reumática",
+  "Feocromocitoma",
+  "Fibrilação atrial",
+  "Fibrose pulmonar idiopática",
+  "Gastroenterite aguda",
+  "Giardíase",
+  "Glomerulonefrite pós-estreptocócica",
+  "Gota",
+  "Granulomatose com poliangeíte",
+  "Gravidez ectópica",
+  "Hanseníase",
+  "Hemocromatose",
+  "Hemorragia subaracnóidea",
+  "Hepatite A",
+  "Hepatite alcoólica",
+  "Hepatite autoimune",
+  "Hepatite B",
+  "Hepatite C",
+  "Hérnia de disco lombar",
+  "Hérnia inguinal encarcerada",
+  "Hidrocefalia de pressão normal",
+  "Hiperaldosteronismo primário",
+  "Hiperparatireoidismo primário",
+  "Hipertensão pulmonar",
+  "Hipopituitarismo",
+  "Hipotireoidismo (tireoidite de Hashimoto)",
+  "Histoplasmose",
+  "HIV/AIDS",
+  "Infarto agudo do miocárdio",
+  "Influenza",
+  "Insuficiência cardíaca",
+  "Intoxicação por monóxido de carbono",
+  "Intoxicação por paracetamol",
+  "Invaginação intestinal",
+  "Isquemia mesentérica aguda",
+  "Leishmaniose visceral",
+  "Leptospirose",
+  "Leucemia linfoide aguda",
+  "Leucemia linfoide crônica",
+  "Leucemia mieloide aguda",
+  "Leucemia mieloide crônica",
+  "Linfoma de Hodgkin",
+  "Linfoma não Hodgkin",
+  "Lúpus eritematoso sistêmico",
+  "Malária",
+  "Meningite bacteriana",
+  "Meningite tuberculosa",
+  "Meningite viral",
+  "Miastenia gravis",
+  "Mieloma múltiplo",
+  "Miocardite",
+  "Mononucleose infecciosa",
+  "Obstrução intestinal",
+  "Osteomielite",
+  "Osteossarcoma",
+  "Pancreatite aguda",
+  "Pancreatite crônica",
+  "Pericardite aguda",
+  "Peritonite bacteriana espontânea",
+  "Pielonefrite aguda",
+  "Pneumonia adquirida na comunidade",
+  "Pneumonia por Pneumocystis jirovecii",
+  "Pneumotórax espontâneo",
+  "Poliarterite nodosa",
+  "Policitemia vera",
+  "Polimialgia reumática",
+  "Porfiria aguda intermitente",
+  "Pré-eclâmpsia",
+  "Prolactinoma",
+  "Púrpura trombocitopênica imune",
+  "Púrpura trombocitopênica trombótica",
+  "Rabdomiólise",
+  "Raiva",
+  "Sarcoidose",
+  "Sepse",
+  "Sífilis",
+  "Síndrome da angústia respiratória aguda",
+  "Síndrome de Cushing",
+  "Síndrome de Guillain-Barré",
+  "Síndrome de Mallory-Weiss",
+  "Síndrome de Sjögren",
+  "Síndrome de Takotsubo",
+  "Síndrome do intestino irritável",
+  "Síndrome hemolítico-urêmica",
+  "Síndrome nefrótica",
+  "Tamponamento cardíaco",
+  "Taquicardia supraventricular",
+  "Tétano",
+  "Torção de ovário",
+  "Torção testicular",
+  "Toxoplasmose",
+  "Tromboembolismo pulmonar",
+  "Trombose venosa profunda",
+  "Tuberculose pulmonar",
+  "Tumor cerebral (glioblastoma)",
+  "Úlcera péptica",
+  "Úlcera péptica perfurada",
+  "Varicela",
+  "Varizes esofágicas",
+  "Vasculite por IgA (Henoch-Schönlein)",
+  "Volvo de sigmoide"
+ ],
+ "synonyms": {
+  "Tromboembolismo pulmonar": [
+   "TEP",
+   "Embolia pulmonar"
+  ],
+  "Diabetes mellitus tipo 1": [
+   "DM1",
+   "Diabetes tipo 1",
+   "Cetoacidose diabética"
+  ],
+  "Diabetes mellitus tipo 2": [
+   "DM2",
+   "Diabetes tipo 2"
+  ],
+  "Lúpus eritematoso sistêmico": [
+   "LES",
+   "Lúpus",
+   "Nefrite lúpica"
+  ],
+  "Leptospirose": [
+   "Doença de Weil",
+   "Síndrome de Weil"
+  ],
+  "Tuberculose pulmonar": [
+   "TB",
+   "TB pulmonar",
+   "Tuberculose"
+  ],
+  "Síndrome de Guillain-Barré": [
+   "Guillain-Barré",
+   "SGB"
+  ],
+  "Infarto agudo do miocárdio": [
+   "IAM",
+   "Infarto",
+   "Ataque cardíaco",
+   "Síndrome coronariana aguda"
+  ],
+  "Apendicite aguda": [
+   "Apendicite"
+  ],
+  "Dengue": [
+   "Dengue clássica",
+   "Febre da dengue"
+  ],
+  "Meningite bacteriana": [
+   "Meningite meningocócica",
+   "Meningococcemia",
+   "Meningite pneumocócica"
+  ],
+  "Pancreatite aguda": [
+   "Pancreatite"
+  ],
+  "Doença de Addison": [
+   "Insuficiência adrenal",
+   "Insuficiência adrenal primária",
+   "Crise addisoniana"
+  ],
+  "Hipotireoidismo (tireoidite de Hashimoto)": [
+   "Hipotireoidismo",
+   "Tireoidite de Hashimoto",
+   "Hashimoto"
+  ],
+  "Endocardite infecciosa": [
+   "Endocardite",
+   "Endocardite bacteriana"
+  ],
+  "Dissecção aguda de aorta": [
+   "Dissecção de aorta",
+   "Dissecção aórtica"
+  ],
+  "Doença de Graves": [
+   "Hipertireoidismo",
+   "Tireotoxicose",
+   "Basedow-Graves"
+  ],
+  "Acidente vascular cerebral isquêmico": [
+   "AVC isquêmico",
+   "AVCi",
+   "Derrame"
+  ],
+  "Acidente vascular cerebral hemorrágico": [
+   "AVC hemorrágico",
+   "AVCh",
+   "Derrame"
+  ],
+  "Doença pulmonar obstrutiva crônica": [
+   "DPOC",
+   "Enfisema",
+   "Bronquite crônica"
+  ],
+  "Insuficiência cardíaca": [
+   "IC",
+   "ICC",
+   "Insuficiência cardíaca congestiva"
+  ],
+  "HIV/AIDS": [
+   "HIV",
+   "AIDS",
+   "SIDA"
+  ],
+  "Doença do refluxo gastroesofágico": [
+   "DRGE",
+   "Refluxo"
+  ],
+  "Pneumonia adquirida na comunidade": [
+   "PAC",
+   "Pneumonia"
+  ],
+  "Trombose venosa profunda": [
+   "TVP"
+  ],
+  "Artrite reumatoide": [
+   "AR"
+  ],
+  "Esclerose lateral amiotrófica": [
+   "ELA"
+  ],
+  "Esclerose múltipla": [
+   "EM"
+  ],
+  "Púrpura trombocitopênica imune": [
+   "PTI"
+  ],
+  "Púrpura trombocitopênica trombótica": [
+   "PTT"
+  ],
+  "Síndrome hemolítico-urêmica": [
+   "SHU"
+  ],
+  "Leucemia linfoide aguda": [
+   "LLA"
+  ],
+  "Leucemia mieloide aguda": [
+   "LMA"
+  ],
+  "Leucemia mieloide crônica": [
+   "LMC"
+  ],
+  "Leucemia linfoide crônica": [
+   "LLC"
+  ],
+  "Fibrilação atrial": [
+   "FA"
+  ],
+  "Síndrome do intestino irritável": [
+   "SII"
+  ],
+  "Doença inflamatória pélvica": [
+   "DIP"
+  ],
+  "Síndrome de Cushing": [
+   "Hipercortisolismo"
+  ],
+  "Sepse": [
+   "Septicemia",
+   "Choque séptico"
+  ],
+  "Doença de Chagas": [
+   "Tripanossomíase americana"
+  ],
+  "Hanseníase": [
+   "Lepra"
+  ],
+  "Cólica renal (nefrolitíase)": [
+   "Cólica renal",
+   "Litíase renal",
+   "Pedra no rim"
+  ],
+  "Síndrome de Takotsubo": [
+   "Cardiomiopatia de Takotsubo"
+  ],
+  "Esclerodermia (esclerose sistêmica)": [
+   "Esclerodermia",
+   "Esclerose sistêmica"
+  ],
+  "Vasculite por IgA (Henoch-Schönlein)": [
+   "Henoch-Schönlein",
+   "Púrpura de Henoch-Schönlein"
+  ],
+  "Linfoma de Hodgkin": [
+   "Doença de Hodgkin"
+  ],
+  "Hérnia de disco lombar": [
+   "Hérnia de disco"
+  ],
+  "Úlcera péptica": [
+   "Úlcera gástrica",
+   "Úlcera duodenal"
+  ],
+  "Gota": [
+   "Artrite gotosa"
+  ],
+  "Raiva": [
+   "Hidrofobia"
+  ],
+  "Câncer colorretal": [
+   "Câncer de cólon",
+   "Câncer de reto"
+  ],
+  "Mononucleose infecciosa": [
+   "Mononucleose"
+  ],
+  "Influenza": [
+   "Gripe"
+  ],
+  "Varicela": [
+   "Catapora"
+  ],
+  "Doença de Parkinson": [
+   "Parkinson"
+  ],
+  "Doença de Alzheimer": [
+   "Alzheimer"
+  ],
+  "Febre reumática": [
+   "Cardite reumática"
+  ]
+ }
+}

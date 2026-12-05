@@ -1,0 +1,155 @@
+{
+ "start": "2026-12-06",
+ "cases": [
+  {
+   "a": "Tromboembolismo pulmonar",
+   "i": [
+    "Mulher, 34 anos, advogada. Há 1 dia com falta de ar súbita e dor no peito que piora ao respirar fundo, com um episódio de desmaio. Tosse seca e escarro com raias de sangue.",
+    "Usa anticoncepcional oral combinado há 6 anos. Fuma 10 cigarros por dia. Voltou há 3 dias de uma viagem de avião de 12 horas. Sem outras doenças. A mãe teve trombose venosa profunda aos 45 anos.",
+    "FC 118 bpm, FR 28 irpm, PA 100x60 mmHg, saturação 89% em ar ambiente. Panturrilha direita edemaciada e dolorosa; pulmões limpos. ECG: taquicardia sinusal com padrão S1Q3T3. Radiografia de tórax sem alterações. D-dímero 4.800 ng/mL.",
+    "Angiotomografia de tórax: falhas de enchimento nas artérias pulmonares principais, bilateralmente. Ecocardiograma: dilatação do ventrículo direito."
+   ],
+   "n": "A tríade clássica é rara. A probabilidade pré-teste (escore de Wells) orienta o uso do D-dímero e da angiotomografia."
+  },
+  {
+   "a": "Diabetes mellitus tipo 1",
+   "i": [
+    "Menino, 11 anos, estudante. Há 3 semanas com muita sede, urina em grande volume e perda de 5 kg. Há 2 dias com vômitos, dor abdominal e sonolência.",
+    "Sem doenças prévias e vacinação em dia. Não usa medicações. Alimentação habitual. A avó materna tem hipotireoidismo autoimune.",
+    "Desidratado, hálito frutado, respiração rápida e profunda (FR 36 irpm), Glasgow 13. Glicemia capilar 512 mg/dL. Gasometria venosa: pH 7,08 e bicarbonato 6 mEq/L. Cetonúria 3+.",
+    "Hemoglobina glicada 13,2%. Anti-GAD e anti-insulina positivos. Peptídeo C indetectável."
+   ],
+   "n": "A cetoacidose diabética é uma forma frequente de apresentação inicial do DM1 em crianças."
+  },
+  {
+   "a": "Lúpus eritematoso sistêmico",
+   "i": [
+    "Mulher, 26 anos, estudante. Há 4 meses com dor e inchaço nas mãos e punhos, febre baixa intermitente, cansaço e queda de cabelo. As manchas na face pioram com o sol.",
+    "Aftas orais indolores recorrentes. Sem outras doenças e sem medicações contínuas. Nunca fumou. A tia materna tem artrite.",
+    "Eritema na face poupando o sulco nasolabial. Artrite simétrica de mãos. Edema de pernas. Hb 9,8 g/dL, plaquetas 98.000/mm³, leucócitos 3.200/mm³ com linfopenia. Urina: proteinúria 2+ e hematúria. Creatinina 1,3 mg/dL. FAN 1:640, nuclear homogêneo.",
+    "Anti-DNA nativo e anti-Sm positivos. C3 e C4 baixos. Biópsia renal: glomerulonefrite proliferativa difusa (classe IV)."
+   ],
+   "n": "Os critérios classificatórios combinam clínica e imunologia. A nefrite classe IV pede imunossupressão precoce."
+  },
+  {
+   "a": "Leptospirose",
+   "i": [
+    "Homem, 38 anos, auxiliar de limpeza urbana. Febre alta, calafrios e dor muscular intensa, principalmente nas panturrilhas, há 5 dias. Há 1 dia com olhos amarelados e urina escura.",
+    "Saudável, sem medicações. Bebe socialmente. Mora em área de alagamento e limpou bueiros após uma enchente, há 10 dias, sem luvas e botas.",
+    "Icterícia intensa, hiperemia conjuntival, dor à palpação das panturrilhas, PA 105x65 mmHg. Bilirrubina total 14 mg/dL (direta 11), TGO 90 e TGP 75 U/L, creatinina 3,2 mg/dL, potássio 3,1 mEq/L, plaquetas 62.000/mm³, CPK elevada.",
+    "IgM para leptospira (ELISA) positivo. Microaglutinação com soroconversão na segunda amostra."
+   ],
+   "n": "A forma grave (síndrome de Weil) cursa com icterícia, lesão renal com hipocalemia e plaquetopenia, sem grande aumento de transaminases."
+  },
+  {
+   "a": "Tuberculose pulmonar",
+   "i": [
+    "Homem, 45 anos, pedreiro. Tosse há 2 meses, antes seca e agora com catarro amarelado e raias de sangue. Suor noturno, febre no fim da tarde e perda de 8 kg.",
+    "Fuma há 25 anos e bebe com frequência. Sem doenças conhecidas e sem medicações. Mora com 5 pessoas em casa de 3 cômodos. Um irmão tratou uma doença do pulmão no ano passado.",
+    "Emagrecido e pálido. Estertores no ápice do pulmão direito. Saturação 94%. Radiografia: cavitação no lobo superior direito com infiltrado ao redor. Leucócitos 11.000/mm³, anemia leve. Anti-HIV negativo.",
+    "Teste rápido molecular no escarro: Mycobacterium tuberculosis detectado, sem resistência à rifampicina. Baciloscopia positiva (2+)."
+   ],
+   "n": "Tosse por 3 semanas ou mais define o sintomático respiratório, que deve ser investigado para TB."
+  },
+  {
+   "a": "Síndrome de Guillain-Barré",
+   "i": [
+    "Homem, 29 anos, engenheiro. Formigamento nos pés, seguido de fraqueza nas pernas que subiu em 4 dias, com dificuldade para subir escadas. Hoje, dificuldade para engolir.",
+    "Saudável, sem medicações, vacinação em dia. Teve diarreia aguda há 3 semanas, depois de um churrasco.",
+    "Fraqueza simétrica dos quatro membros, maior nas pernas, com ausência de reflexos. Vibração reduzida nos pés. Fraqueza facial bilateral. Capacidade vital forçada de 1,8 L (reduzida). Glicemia, eletrólitos, CPK e TSH normais.",
+    "Líquor: proteína 98 mg/dL e 2 células/mm³ (dissociação albuminocitológica). Eletroneuromiografia: polirradiculoneuropatia desmielinizante."
+   ],
+   "n": "O gatilho clássico é a infecção por Campylobacter jejuni. Monitorar a capacidade vital: há risco de falência respiratória."
+  },
+  {
+   "a": "Infarto agudo do miocárdio",
+   "i": [
+    "Homem, 58 anos, taxista. Há 40 minutos com dor forte no meio do peito, em aperto, que irradia para o braço esquerdo e a mandíbula, com suor frio e náuseas.",
+    "Hipertenso e com colesterol alto, sem tratamento regular. Fuma 1 maço por dia há 35 anos. O pai morreu de infarto aos 52 anos. Usa losartana de forma irregular.",
+    "Pálido e suado, PA 150x95 mmHg, FC 96 bpm. ECG: supradesnivelamento do segmento ST de V1 a V4. Troponina inicial elevada. Radiografia de tórax normal.",
+    "Cateterismo: oclusão aguda do terço proximal da artéria descendente anterior. Ecocardiograma: hipocinesia da parede anterior."
+   ],
+   "n": "No infarto com supra de ST, o tempo até a reperfusão define o prognóstico."
+  },
+  {
+   "a": "Apendicite aguda",
+   "i": [
+    "Homem, 19 anos, estudante. Dor abdominal que começou ao redor do umbigo há 18 horas e foi para a parte inferior direita. Náuseas, um vômito e falta de apetite.",
+    "Saudável, sem cirurgias prévias e sem medicações. Sem alterações do hábito intestinal. Vacinação em dia.",
+    "Febre de 37,9 °C. Dor à palpação no ponto de McBurney, com defesa local e Blumberg positivo. Leucócitos 15.200/mm³ com desvio à esquerda, PCR 68 mg/L. Urina normal.",
+    "Tomografia de abdome: apêndice com 11 mm, parede espessada e borramento da gordura ao redor, com apendicolito."
+   ],
+   "n": "A dor que migra com anorexia é a história clássica. O diagnóstico é clínico, e a imagem ajuda nos casos duvidosos."
+  },
+  {
+   "a": "Dengue",
+   "i": [
+    "Mulher, 27 anos, professora. Febre alta há 4 dias, dor atrás dos olhos, dor no corpo e manchas vermelhas na pele. Hoje com dor abdominal e vômitos.",
+    "Saudável, sem medicações. Mora em bairro com casos recentes e tem água parada no quintal. Nunca teve dengue confirmada.",
+    "PA 90x60 mmHg, FC 110 bpm, extremidades frias. Prova do laço positiva e dor à palpação do hipocôndrio direito. Hematócrito 52% (antes 41%), plaquetas 38.000/mm³, leucócitos 2.800/mm³. Albumina 2,8 g/dL.",
+    "NS1 positivo. Ultrassom: derrame pleural à direita e espessamento da parede da vesícula biliar."
+   ],
+   "n": "Os sinais de alarme (dor abdominal, vômitos, hemoconcentração) surgem na queda da febre e pedem hidratação e observação."
+  },
+  {
+   "a": "Meningite bacteriana",
+   "i": [
+    "Mulher, 20 anos, universitária. Febre, dor de cabeça intensa e vômitos há 12 horas. Evoluiu com rigidez no pescoço e confusão mental. Surgiram manchas roxas nas pernas.",
+    "Saudável, vacinação incompleta, sem medicações. Mora em república com 6 colegas, e uma delas teve febre e dor de garganta na semana passada.",
+    "Temperatura 39,6 °C, PA 95x55 mmHg, FC 124 bpm. Rigidez de nuca e Kernig positivo. Petéquias e púrpuras em tronco e pernas. Leucócitos 24.000/mm³ com desvio à esquerda, PCR 240 mg/L.",
+    "Líquor turvo: 3.200 células/mm³ (90% neutrófilos), glicose 12 mg/dL e proteína 310 mg/dL. Bacterioscopia com diplococos gram-negativos."
+   ],
+   "n": "Com púrpura e instabilidade, o antibiótico não deve esperar a punção lombar."
+  },
+  {
+   "a": "Pancreatite aguda",
+   "i": [
+    "Homem, 47 anos, motorista. Dor forte na parte alta do abdome, em faixa, que irradia para as costas, há 10 horas, com vômitos. Piora deitado e melhora inclinado para a frente.",
+    "Bebe cerca de 8 doses de destilado por dia há 15 anos. Teve episódio parecido há 2 anos. Sem outras doenças e sem medicações.",
+    "Febre baixa, FC 108 bpm, dor à palpação do epigástrio sem sinais de peritonite. Lipase 1.850 U/L (referência até 60). Leucócitos 14.000/mm³, glicemia 210 mg/dL, cálcio 8,0 mg/dL. Radiografia de tórax normal.",
+    "Tomografia de abdome: pâncreas aumentado com borramento da gordura peripancreática e coleções líquidas, sem necrose. Ultrassom: vesícula sem cálculos."
+   ],
+   "n": "O diagnóstico exige 2 de 3 critérios: dor típica, lipase ou amilase acima de 3 vezes o limite e imagem compatível."
+  },
+  {
+   "a": "Doença de Addison",
+   "i": [
+    "Mulher, 36 anos, bancária. Há 8 meses com cansaço extremo, perda de 7 kg, tontura ao levantar e desejo de comer sal. Há 2 dias com vômitos e dor abdominal.",
+    "Tem vitiligo e usa levotiroxina por tireoidite de Hashimoto. Sem outras medicações. A irmã tem diabetes tipo 1.",
+    "Pele e cicatrizes mais escuras, pregas das palmas hiperpigmentadas. PA 80x50 mmHg. Sódio 124 mEq/L, potássio 5,9 mEq/L, glicemia 58 mg/dL. Cortisol às 8h: 2,1 µg/dL.",
+    "ACTH elevado e teste de estímulo com ACTH sintético sem resposta do cortisol. Anticorpo anti-21-hidroxilase positivo."
+   ],
+   "n": "A hiperpigmentação indica ACTH elevado, o que aponta para falência da própria suprarrenal. Na crise, a hidrocortisona não deve esperar exames."
+  },
+  {
+   "a": "Doença de Graves",
+   "i": [
+    "Mulher, 31 anos, designer. Há 3 meses com palpitações, tremor nas mãos, calor excessivo, irritabilidade e perda de 6 kg apesar de comer mais. Olhos saltados.",
+    "Sem doenças prévias e sem medicações. Fuma. A mãe tem doença de tireoide. Menstruação mais escassa.",
+    "FC 116 bpm, PA 140x60 mmHg, pele quente e úmida, tremor fino. Tireoide aumentada de forma difusa, com sopro. Exoftalmia bilateral. TSH menor que 0,01 mUI/L, T4 livre 4,2 ng/dL (referência até 1,8).",
+    "Anticorpo anti-receptor de TSH (TRAb) positivo. Cintilografia: captação difusa e aumentada em toda a glândula."
+   ],
+   "n": "A oftalmopatia e o bócio difuso com sopro distinguem a doença de Graves de outras causas de tireotoxicose. O tabagismo piora os olhos."
+  },
+  {
+   "a": "Endocardite infecciosa",
+   "i": [
+    "Homem, 33 anos, desempregado. Febre e calafrios há 3 semanas, cansaço e perda de 5 kg. Há 4 dias com falta de ar aos esforços.",
+    "Usa cocaína injetável há 6 anos, compartilhando seringas. Sem tratamento prévio. Sem doença cardíaca conhecida.",
+    "Febre de 38,8 °C, sopro sistólico novo na borda esternal esquerda, que piora na inspiração. Lesões pequenas e indolores nas palmas. Hb 9,5 g/dL, PCR 140 mg/L. Radiografia de tórax: múltiplos nódulos pulmonares periféricos.",
+    "Três pares de hemoculturas positivos para Staphylococcus aureus. Ecocardiograma transesofágico: vegetação de 14 mm na valva tricúspide."
+   ],
+   "n": "Em usuários de drogas injetáveis, a valva tricúspide é a mais atingida, e os êmbolos sépticos vão para os pulmões."
+  },
+  {
+   "a": "Dissecção aguda de aorta",
+   "i": [
+    "Homem, 62 anos, caminhoneiro. Dor súbita, de intensidade máxima desde o início, no peito com irradiação para as costas, como algo rasgando. Sensação de desmaio.",
+    "Hipertenso há 20 anos, com mau controle. Fuma há 40 anos. Usa anlodipino. O irmão teve aneurisma de aorta.",
+    "PA 190x100 mmHg no braço direito e 140x80 mmHg no esquerdo. Sopro diastólico novo no foco aórtico. ECG: hipertrofia ventricular esquerda, sem supra de ST. Radiografia de tórax: mediastino alargado.",
+    "Angiotomografia de aorta: flap intimal na aorta ascendente que se estende até o arco, com falsa luz."
+   ],
+   "n": "A diferença de pressão entre os braços e o mediastino alargado são pistas. Anticoagulante e trombolítico podem ser fatais."
+  }
+ ]
+}

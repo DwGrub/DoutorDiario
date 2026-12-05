@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Doutor Diário – Qual é o diagnóstico?</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+:root{--bg:#e9eff0;--surf:#f9fbfb;--ink:#12303a;--mut:#5b727a;--line:#c5d3d6;--acc:#0e6e73;--acc-ink:#fff;--bad:#b83a32;--ok:#2f7d4f;--lock:#dbe5e7;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1c20;--surf:#16282d;--ink:#e3eef0;--mut:#8ba4ab;--line:#2b434a;--acc:#4fc1c6;--acc-ink:#07262a;--bad:#ef7d74;--ok:#6fcf93;--lock:#1b3037;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1c20;--surf:#16282d;--ink:#e3eef0;--mut:#8ba4ab;--line:#2b434a;--acc:#4fc1c6;--acc-ink:#07262a;--bad:#ef7d74;--ok:#6fcf93;--lock:#1b3037;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:20px 16px 48px}
+h1{font:600 30px/1.1 Newsreader,Georgia,serif;margin:0}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.sub{color:var(--mut);font-size:14px}
+.tubes{display:flex;gap:6px;margin:18px 0 14px}
+.tube{flex:1;height:10px;border-radius:5px;background:var(--lock);transition:background .3s}
+.tube.on{background:var(--acc)}.tube.bad{background:var(--bad)}.tube.good{background:var(--ok)}
+.card{background:var(--surf);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:6px;padding:14px 16px;margin:0 0 12px}
+.card h2{font:600 15px/1.2 "Instrument Sans",sans-serif;margin:0 0 6px;color:var(--acc)}
+.card p{margin:0;font:400 18px/1.55 Newsreader,Georgia,serif;max-width:62ch}
+.card.new{animation:in .5s ease-out}
+@keyframes in{from{background:var(--lock)}to{background:var(--surf)}}
+.card.lock{border-left-color:var(--line);background:transparent;border-style:dashed;border-left-style:dashed}
+.card.lock h2{color:var(--mut);margin:0;font-weight:400}
+.final{border-left-color:var(--bad)}.final h2{color:var(--bad)}
+.guess{position:relative;margin:18px 0 10px}
+.row{display:flex;gap:8px}
+input{flex:1;min-width:0;font:inherit;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--surf);color:var(--ink)}
+input:focus-visible,button:focus-visible,li:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+button{font:600 16px "Instrument Sans",sans-serif;padding:12px 18px;border:0;border-radius:6px;background:var(--acc);color:var(--acc-ink);cursor:pointer}
+button.sec{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button:disabled{opacity:.45;cursor:default}
+ul.opts{list-style:none;margin:4px 0 0;padding:0;position:absolute;left:0;right:0;z-index:5;background:var(--surf);border:1px solid var(--line);border-radius:6px;max-height:260px;overflow-y:auto;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+ul.opts li{padding:10px 12px;cursor:pointer}
+ul.opts li[aria-selected="true"],ul.opts li:hover{background:var(--acc);color:var(--acc-ink)}
+.hist{list-style:none;padding:0;margin:0 0 14px}
+.hist li{display:flex;gap:10px;align-items:center;padding:8px 12px;border:1px solid var(--line);border-radius:6px;margin-bottom:6px;background:var(--surf)}
+.hist .x{color:var(--bad);font-weight:600}.hist .v{color:var(--ok);font-weight:600}
+.res{border:2px solid var(--ok);border-radius:8px;padding:16px;background:var(--surf);margin-top:8px}
+.res.lost{border-color:var(--bad)}
+.res h2{font:600 24px/1.2 Newsreader,Georgia,serif;margin:0 0 6px}
+.res p{margin:0 0 10px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.msg{color:var(--mut);font-size:14px;min-height:20px}
+footer{margin-top:28px;color:var(--mut);font-size:13px}
+@media (prefers-reduced-motion:reduce){.card.new{animation:none}.tube{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><h1>Doutor Diário</h1><span class="sub" id="meta"></span></div>
+  <p class="sub" style="margin:6px 0 0">Descubra o diagnóstico. Cada erro libera uma nova informação do caso. Você tem 4 tentativas.</p>
+  <div class="tubes" id="tubes" aria-hidden="true"></div>
+  <div id="cards"></div>
+  <ul class="hist" id="hist"></ul>
+  <div id="play">
+    <div class="guess">
+      <div class="row">
+        <input id="q" type="text" autocomplete="off" placeholder="Digite uma hipótese diagnóstica" role="combobox" aria-expanded="false" aria-controls="opts" aria-label="Hipótese diagnóstica">
+        <button id="go" disabled>Palpitar</button>
+      </div>
+      <ul class="opts" id="opts" role="listbox" hidden></ul>
+    </div>
+    <div class="msg" id="msg"></div>
+  </div>
+  <div id="end"></div>
+  <footer>Casos didáticos, escritos a partir de apresentações clínicas típicas. Uso educacional; não substitui avaliação médica. O caso muda todo dia à 00:00 (horário de Brasília).</footer>
+</main>
+<script>
+(async()=>{try{const [cs,hy]=await Promise.all(["cases.json","hypotheses.json"].map(u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()})));start(hy.list,cs.cases,hy.synonyms,cs.start)}catch(e){document.getElementById("cards").textContent="Não foi possível carregar os casos. Recarregue a página."}})();
+function start(H,CASES,SY,START){
+function res(v){const n=norm(v);return H.find(h=>norm(h)===n||(SY[h]||[]).some(a=>norm(a)===n))||null}
+function hint(h,v){const a=(SY[h]||[]).find(a=>norm(a).includes(v));return a&&!norm(h).includes(v)?' <small style="opacity:.75">('+a+')</small>':''}
+const TITLES=["Identificação e história da doença","Antecedentes","Exame físico e exames complementares","Exame decisivo"];
+const MAX=4;
+const $=id=>document.getElementById(id);
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const ST={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+function brt(){const p={};new Intl.DateTimeFormat("en-CA",{timeZone:"America/Sao_Paulo",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value);return p}
+const t0=brt(),DAY=Math.floor(Date.UTC(+t0.year,+t0.month-1,+t0.day)/864e5);
+const SD=START.split("-"),IDX=DAY-Math.floor(Date.UTC(+SD[0],+SD[1]-1,+SD[2])/864e5);
+const C=CASES[IDX>=0&&IDX<CASES.length?IDX:((DAY%CASES.length)+CASES.length)%CASES.length];
+const KEY="pd:"+DAY;
+let S=ST.get(KEY)||{g:[]};
+const won=()=>S.g.includes(C.a), over=()=>won()||S.g.length>=MAX;
+
+let sel=-1,shown=[];
+function render(newIdx){
+  const vis=over()?4:Math.min(4,S.g.length+1);
+  $("meta").textContent="Caso nº "+(DAY%1000)+" · "+t0.day+"/"+t0.month+"/"+t0.year;
+  $("tubes").innerHTML=Array.from({length:MAX},(_,i)=>{
+    let c="tube";
+    if(i<S.g.length)c+=S.g[i]===C.a?" good":" bad";else if(!over()&&i===S.g.length)c+=" on";
+    return '<div class="'+c+'"></div>'}).join("");
+  $("cards").innerHTML=TITLES.map((t,i)=>i<vis
+    ?'<section class="card'+(i===3?" final":"")+(i===newIdx?" new":"")+'"><h2>'+t+'</h2><p>'+C.i[i]+'</p></section>'
+    :'<section class="card lock"><h2>'+t+' (liberada após um erro)</h2></section>').join("");
+  $("hist").innerHTML=S.g.map(g=>'<li><span class="'+(g===C.a?"v":"x")+'">'+(g===C.a?"✓":"✗")+'</span>'+g+'</li>').join("");
+  $("play").hidden=over();
+  $("msg").textContent=over()?"":"Tentativa "+(S.g.length+1)+" de "+MAX;
+  renderEnd();
+}
+function renderEnd(){
+  const e=$("end");
+  if(!over()){e.innerHTML="";return}
+  const w=won();
+  e.innerHTML='<div class="res'+(w?"":" lost")+'"><h2>'+(w?"Diagnóstico correto em "+S.g.length+(S.g.length>1?" tentativas":" tentativa"):"Não foi dessa vez")+'</h2><p><strong>'+C.a+'</strong>. '+C.n+'</p><div class="acts"><button id="sh">Copiar resultado</button><span class="sub" id="cd"></span></div><div class="msg" id="shm"></div><div class="msg" id="stats"></div></div>';
+  $("sh").onclick=share;tick();showStats();
+}
+function share(){
+  const sq=S.g.map(g=>g===C.a?"🟩":"🟥").join("")+"⬜".repeat(MAX-S.g.length);
+  const txt="Doutor Diário #"+(DAY%1000)+" "+sq+"\n"+location.href.split("#")[0];
+  const ok=()=>$("shm").textContent="Resultado copiado.";
+  try{navigator.clipboard.writeText(txt).then(ok,()=>$("shm").textContent=txt)}catch(e){$("shm").textContent=txt}
+}
+function tick(){
+  const el=$("cd");if(!el)return;
+  const p=brt(),s=86400-(+p.hour*3600+ +p.minute*60+ +p.second);
+  const f=n=>String(n).padStart(2,"0");
+  el.textContent="Próximo caso em "+f(Math.floor(s/3600))+":"+f(Math.floor(s%3600/60))+":"+f(s%60);
+  if(s>=86399&&DAY!==Math.floor(Date.UTC(+p.year,+p.month-1,+p.day)/864e5))location.reload();
+}
+setInterval(()=>{tick();const p=brt();if(Math.floor(Date.UTC(+p.year,+p.month-1,+p.day)/864e5)!==DAY)location.reload()},1000);
+function showStats(){
+  const s=ST.get("pd:stats")||{p:0,w:0,s:0,m:0,l:0};
+  if(s.l!==DAY){s.p++;if(won()){s.w++;s.s=(s.l===DAY-1)?s.s+1:1;s.m=Math.max(s.m,s.s)}else s.s=0;s.l=DAY;ST.set("pd:stats",s)}
+  $("stats").textContent="Jogos: "+s.p+" · Acertos: "+s.w+" · Sequência: "+s.s+" · Melhor sequência: "+s.m;
+}
+
+const q=$("q"),opts=$("opts"),go=$("go");
+function filt(){
+  const v=norm(q.value.trim());
+  shown=v?H.filter(h=>!S.g.includes(h)&&(norm(h).includes(v)||(SY[h]||[]).some(a=>norm(a).includes(v)))).slice(0,30):[];
+  sel=shown.length?0:-1;
+  opts.hidden=!shown.length;q.setAttribute("aria-expanded",String(!!shown.length));
+  opts.innerHTML=shown.map((h,i)=>'<li role="option" tabindex="-1" data-i="'+i+'"'+(i===0?' aria-selected="true"':'')+'>'+h+hint(h,v)+'</li>').join("");
+  go.disabled=!H.includes(q.value.trim())&&sel<0;
+}
+function mark(){[...opts.children].forEach((li,i)=>{li.setAttribute("aria-selected",String(i===sel));if(i===sel)li.scrollIntoView({block:"nearest"})})}
+function pick(h){q.value=h;opts.hidden=true;q.setAttribute("aria-expanded","false");go.disabled=false;q.focus()}
+function submit(){
+  let v=res(q.value.trim());
+  if(!v){if(sel>=0&&!opts.hidden)v=shown[sel];else{$("msg").textContent="Escolha uma hipótese da lista.";return}}
+  if(S.g.includes(v)){$("msg").textContent="Você já tentou essa hipótese.";return}
+  S.g.push(v);ST.set(KEY,S);q.value="";opts.hidden=true;go.disabled=true;
+  render(over()?-1:Math.min(3,S.g.length));
+  if(!over())q.focus();
+}
+q.addEventListener("input",filt);
+q.addEventListener("keydown",e=>{
+  if(e.key==="ArrowDown"&&shown.length){e.preventDefault();sel=(sel+1)%shown.length;mark()}
+  else if(e.key==="ArrowUp"&&shown.length){e.preventDefault();sel=(sel-1+shown.length)%shown.length;mark()}
+  else if(e.key==="Enter"){e.preventDefault();submit()}
+  else if(e.key==="Escape"){opts.hidden=true}
+});
+opts.addEventListener("mousedown",e=>{const li=e.target.closest("li");if(li){e.preventDefault();pick(shown[+li.dataset.i])}});
+document.addEventListener("click",e=>{if(!e.target.closest(".guess"))opts.hidden=true});
+go.onclick=submit;
+render(-1);
+}
+</script>
+</body>
+</html>
