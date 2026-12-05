@@ -150,6 +150,76 @@
     "Angiotomografia de aorta: flap intimal na aorta ascendente que se estende até o arco, com falsa luz."
    ],
    "n": "A diferença de pressão entre os braços e o mediastino alargado são pistas. Anticoagulante e trombolítico podem ser fatais."
+  },
+  {
+   "a": "Leucemia linfoide crônica",
+   "i": [
+    "Homem, 68 anos, aposentado, ex-agricultor. Procurou a unidade básica por cansaço progressivo há 6 meses e aparecimento de \"caroços\" indolores no pescoço e nas axilas. Refere suor noturno ocasional e perda de 3 kg no período, sem febre.",
+    "Hipertenso, em uso de losartana 50 mg ao dia. Nega cirurgias e internações prévias. Ex-tabagista (parou há 15 anos). Pai faleceu de câncer de próstata. Exposição a agrotóxicos por mais de 30 anos.",
+    "Pálido (+/4+), linfonodos cervicais, axilares e inguinais de 2 a 3 cm, móveis, indolores e de consistência borrachosa. Baço palpável a 3 cm do rebordo costal esquerdo. Hb 11,2 g/dL, leucócitos 68.000/mm³ (82% linfócitos), plaquetas 140.000/mm³, LDH normal. O esfregaço mostra linfócitos pequenos e maduros e numerosas sombras nucleares.",
+    "Imunofenotipagem de sangue periférico por citometria de fluxo: população B monoclonal CD19+, CD5+, CD23+, CD200+, CD20 e CD79b com expressão fraca, e restrição de cadeia leve kappa."
+   ],
+   "n": "A linfocitose persistente (>5.000/mm³) em idoso, com linfonodomegalia e esplenomegalia, sugere a doença. As sombras nucleares (manchas de Gumprecht) no esfregaço são típicas, e o diagnóstico é confirmado por citometria de fluxo."
+  },
+  {
+   "a": "Síndrome hemolítico-urêmica",
+   "i": [
+    "Menina, 3 anos, frequenta creche. Há 5 dias com diarreia aquosa que evoluiu para sanguinolenta, com dor abdominal em cólica e vômitos. Há 2 dias está pálida, sonolenta e urina pouco, com urina escura.",
+    "Previamente hígida, com vacinação em dia e desenvolvimento normal. Sem uso de medicações, exceto dipirona. No fim de semana anterior ao início dos sintomas, comeu hambúrguer malpassado em uma festa no sítio da família. Outras crianças da creche tiveram diarreia.",
+    "Pálida, irritadiça, com edema periorbitário e petéquias esparsas nas pernas. PA 120x80 mmHg, FC 130 bpm, T 37,4 °C. Hb 6,8 g/dL, leucócitos 16.000/mm³, plaquetas 45.000/mm³, reticulócitos 8%, LDH 2.400 U/L, haptoglobina indetectável, ureia 150 mg/dL, creatinina 3,1 mg/dL. Coombs direto negativo, coagulograma normal, esfregaço com esquistócitos.",
+    "PCR de fezes positivo para o gene da toxina Shiga (stx2), e coprocultura com crescimento de Escherichia coli O157:H7."
+   ],
+   "n": "A tríade de anemia hemolítica microangiopática, plaquetopenia e lesão renal aguda após diarreia sanguinolenta em criança é característica. Antibióticos e antidiarreicos devem ser evitados, pois podem aumentar o risco de complicações."
+  },
+  {
+   "a": "Úlcera péptica perfurada",
+   "i": [
+    "Mulher, 74 anos, aposentada. Há 6 horas, dor abdominal súbita e intensa, iniciada no epigástrio e depois generalizada, que piora ao se mexer e à tosse. Teve dois vômitos e está com medo de se movimentar.",
+    "Tem osteoartrite de joelhos e usa ibuprofeno 600 mg três vezes ao dia há 2 anos, além de ácido acetilsalicílico 100 mg ao dia. Refere queimação epigástrica frequente nos últimos meses, sem investigação. Hipertensa, em uso de enalapril. Nega etilismo e tabagismo.",
+    "Aspecto toxêmico, imóvel no leito, FC 108 bpm, PA 100x60 mmHg, T 37,9 °C. Abdome em tábua, doloroso à palpação superficial, com descompressão brusca positiva difusa e ruídos hidroaéreos ausentes. Leucócitos 17.500/mm³ com desvio à esquerda, lactato 3,2 mmol/L, amilase normal.",
+    "Tomografia de abdome: pneumoperitônio volumoso, líquido livre na cavidade e espessamento da parede da região pré-pilórica gástrica, com extravasamento de gás e contraste oral adjacente. A radiografia de tórax em pé mostrava ar sob as cúpulas diafragmáticas."
+   ],
+   "n": "O uso crônico de anti-inflamatórios é fator de risco clássico, e o quadro é de abdome agudo perfurativo com dor súbita e abdome em tábua. A radiografia ou a tomografia mostram pneumoperitônio, e o tratamento é cirúrgico."
+  },
+  {
+   "a": "Miocardite",
+   "i": [
+    "Homem, 22 anos, soldado do exército. Há 2 dias com dor torácica precordial em aperto, que piora ao deitar, associada a cansaço e palpitações. Teve febre, coriza e dor de garganta cerca de 10 dias antes.",
+    "Sem doenças prévias, sem cirurgias. Nega uso de drogas ilícitas, anabolizantes e suplementos. Pratica corrida e musculação regularmente. Sem história familiar de morte súbita ou doença cardíaca.",
+    "FC 104 bpm, PA 105x65 mmHg, T 37,6 °C, saturação 97%. Bulhas com terceira bulha audível e estertores finos em bases pulmonares. Troponina I ultrassensível 3.200 ng/L (referência <14), PCR 48 mg/L, BNP 620 pg/mL. ECG com supradesnivelamento côncavo de ST em várias derivações; ecocardiograma com fração de ejeção de 42% e hipocinesia difusa.",
+    "Ressonância magnética cardíaca: edema miocárdico em T2 e realce tardio subepicárdico pelo gadolínio na parede lateral, compatíveis com os critérios de Lake Louise. A angiotomografia de coronárias não mostrou lesões obstrutivas."
+   ],
+   "n": "Em adulto jovem com dor torácica, troponina elevada, pródromo viral e coronárias normais, a miocardite deve ser a principal hipótese. A ressonância cardíaca permite o diagnóstico sem biópsia na maioria dos casos."
+  },
+  {
+   "a": "Malária",
+   "i": [
+    "Homem, 35 anos, engenheiro florestal. Há 4 dias com febre alta, calafrios intensos seguidos de sudorese profusa, cefaleia, dor no corpo e náuseas. A febre veio em picos a cada dois dias.",
+    "Sem doenças crônicas e sem uso de medicamentos. Voltou há 12 dias de 3 semanas de trabalho em área de mata no interior do Pará, onde dormiu em alojamento sem tela e não usou repelente. Não fez nenhuma profilaxia.",
+    "T 39,6 °C, FC 106 bpm, PA 110x70 mmHg. Discretamente ictérico e pálido, com baço palpável a 2 cm do rebordo costal. Hb 10,1 g/dL, leucócitos 4.200/mm³, plaquetas 62.000/mm³, bilirrubina total 3,2 mg/dL (indireta 2,5), LDH 480 U/L, creatinina normal.",
+    "Gota espessa: Plasmodium vivax, com cerca de 2.500 parasitas/mm³. O teste rápido imunocromatográfico também foi positivo."
+   ],
+   "n": "Febre cíclica, esplenomegalia, anemia e plaquetopenia em quem esteve em área endêmica exigem a pesquisa do parasita. A gota espessa é o exame-padrão, e a espécie determina o esquema terapêutico."
+  },
+  {
+   "a": "Taquicardia supraventricular",
+   "i": [
+    "Mulher, 29 anos, professora. Durante a aula, iniciou subitamente palpitações muito rápidas e regulares, com aperto no peito, tontura e suor frio. Os sintomas começaram há 40 minutos e ela foi levada ao pronto-socorro.",
+    "Já teve episódios semelhantes, mais curtos, que cessavam sozinhos em poucos minutos. Sem doenças crônicas, sem medicações além de anticoncepcional oral. Toma 4 a 5 cafés por dia, não fuma e não usa drogas. Sem história familiar de morte súbita.",
+    "Ansiosa e pálida, FC 186 bpm com pulso regular, PA 104x68 mmHg, FR 20 irpm, saturação 98%. Ausculta cardíaca sem sopros e pulmões limpos. Troponina negativa, potássio 4,1 mEq/L, magnésio normal, TSH 1,8 mUI/L, hemoglobina 13 g/dL.",
+    "ECG de 12 derivações: taquicardia regular de QRS estreito a 186 bpm, sem ondas P visíveis. Após adenosina 6 mg em bolus endovenoso, houve reversão imediata para ritmo sinusal."
+   ],
+   "n": "Início e término abruptos de palpitações em jovem sem cardiopatia sugerem reentrada nodal. Em paciente estável, manobras vagais e adenosina tratam e confirmam o diagnóstico."
+  },
+  {
+   "a": "Mononucleose infecciosa",
+   "i": [
+    "Rapaz, 17 anos, estudante do ensino médio. Há 8 dias com febre, dor de garganta intensa, cansaço importante e inchaço no pescoço. Dorme a maior parte do dia e perdeu o apetite.",
+    "Sem doenças prévias. Procurou atendimento no 3º dia de sintomas e iniciou amoxicilina, mas apareceu uma erupção avermelhada pelo corpo no 5º dia de uso. Namora há 3 semanas e compartilha copos e bebidas com amigos. Joga futebol.",
+    "T 38,6 °C. Amígdalas aumentadas com exsudato esbranquiçado, petéquias no palato, linfonodos cervicais anteriores e posteriores dolorosos e esplenomegalia discreta. Exantema maculopapular no tronco. Leucócitos 14.500/mm³ (62% linfócitos, 12% atípicos), plaquetas 120.000/mm³, AST 120 U/L, ALT 140 U/L. Teste rápido para estreptococo negativo.",
+    "Sorologia: anticorpos IgM e IgG anti-VCA do vírus Epstein-Barr positivos, com anti-EBNA negativo, indicando infecção aguda."
+   ],
+   "n": "A tríade de febre, faringite e linfadenopatia com linfocitose atípica em adolescente é típica, e o rash após aminopenicilina é um achado clássico. A esplenomegalia exige afastar esportes de contato por cerca de 4 semanas pelo risco de ruptura esplênica."
   }
  ]
 }
