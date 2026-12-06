@@ -220,6 +220,76 @@
     "Sorologia: anticorpos IgM e IgG anti-VCA do vírus Epstein-Barr positivos, com anti-EBNA negativo, indicando infecção aguda."
    ],
    "n": "A tríade de febre, faringite e linfadenopatia com linfocitose atípica em adolescente é típica, e o rash após aminopenicilina é um achado clássico. A esplenomegalia exige afastar esportes de contato por cerca de 4 semanas pelo risco de ruptura esplênica."
+  },
+  {
+   "a": "Câncer de tireoide",
+   "i": [
+    "Mulher, 38 anos, professora. Notou há 4 meses um nódulo indolor na região anterior do pescoço, que cresceu lentamente. Nas últimas semanas está com rouquidão leve, sem falta de ar nem dificuldade para engolir.",
+    "Foi tratada de linfoma de Hodgkin aos 12 anos, com quimioterapia e radioterapia cervical. Sem uso de medicações. Nunca fumou, e a mãe é saudável. Menstruação regular e duas gestações sem intercorrências.",
+    "Bom estado geral, FC 78 bpm, PA 118x76 mmHg. Nódulo de 2,5 cm no lobo direito da tireoide, endurecido, pouco móvel à deglutição, com linfonodo cervical palpável e endurecido no nível III à direita. TSH 1,8 mUI/L e T4 livre 1,2 ng/dL. Ultrassonografia: nódulo sólido hipoecoico, mais alto que largo, com margens irregulares e microcalcificações.",
+    "Punção aspirativa por agulha fina guiada por ultrassom: citologia Bethesda VI, com células de núcleos aumentados, em vidro fosco, com sulcos e pseudoinclusões intranucleares, compatível com carcinoma papilífero."
+   ],
+   "n": "Nódulo sólido, hipoecoico, com microcalcificações e linfonodo suspeito, em paciente com radioterapia cervical prévia, exige punção aspirativa. O carcinoma papilífero é o tipo mais comum e tem excelente prognóstico quando tratado."
+  },
+  {
+   "a": "Tétano",
+   "i": [
+    "Homem, 52 anos, agricultor. Há 3 dias com rigidez na mandíbula, que dificulta mastigar e abrir a boca, e dor em nuca e dorso. Hoje apresentou espasmos musculares dolorosos desencadeados por barulho e toque.",
+    "Há cerca de 10 dias machucou o pé com um prego enferrujado na lavoura, lavou só com água e não procurou atendimento. Não se lembra da última vacinação, e a caderneta nunca foi atualizada na vida adulta. Sem doenças crônicas. Etilista social, sem medicações regulares.",
+    "Lúcido e orientado, T 37,8 °C, FC 110 bpm, PA 150x95 mmHg, sudorese profusa. Trismo importante, contratura dos músculos faciais com expressão de riso fixo, rigidez de nuca e abdome em tábua. Cicatriz crostosa com secreção discreta na planta do pé direito. Leucócitos 12.000/mm³, CK 600 U/L, glicemia e cálcio normais. LCR normal.",
+    "Cultura da ferida negativa para anaeróbios, o que não afasta a doença, pois o exame é pouco sensível. O diagnóstico é clínico: trismo, espasmos reflexos com consciência preservada, ferida contaminada prévia e esquema vacinal ausente ou incompleto."
+   ],
+   "n": "O diagnóstico é clínico e não deve esperar exame laboratorial. O tratamento inclui imunoglobulina antitetânica, desbridamento da ferida, antibiótico, relaxantes musculares e ambiente com pouco estímulo."
+  },
+  {
+   "a": "Púrpura trombocitopênica imune",
+   "i": [
+    "Menina, 6 anos, estudante. Há 2 dias surgiram manchas arroxeadas pelo corpo e pequenos pontos vermelhos nas pernas, além de dois episódios de sangramento nasal. Está bem, sem febre, dor ou outras queixas.",
+    "Teve gripe com febre e coriza há 2 semanas, já resolvida. Vacinação em dia, sem doenças prévias, sem uso de medicações e sem história de sangramentos. Nenhum familiar com doenças do sangue.",
+    "Bom estado geral, afebril, FC 96 bpm. Petéquias em tronco e membros, equimoses em pernas e uma pequena lesão hemorrágica na mucosa oral. Sem linfonodomegalia nem hepatoesplenomegalia. Hb 12,4 g/dL, leucócitos 7.800/mm³ com diferencial normal, plaquetas 8.000/mm³. TP e TTPa normais.",
+    "O esfregaço de sangue periférico mostra plaquetas escassas e de tamanho aumentado, sem esquizócitos nem blastos. O mielograma, quando realizado, mostra megacariócitos normais ou aumentados e as demais séries preservadas. O diagnóstico é de exclusão de outras causas de plaquetopenia."
+   ],
+   "n": "Plaquetopenia isolada em criança bem, após infecção viral, com esfregaço sem outras alterações, sugere a doença. O diagnóstico é de exclusão, e a conduta depende do risco de sangramento."
+  },
+  {
+   "a": "Hérnia de disco lombar",
+   "i": [
+    "Homem, 44 anos, motorista de caminhão. Há 3 semanas com dor lombar intensa que irradia para a região glútea, a face posterior da coxa e da perna direita até o pé, como um choque. A dor piora ao tossir, ao sentar por muito tempo e ao se inclinar para frente, e melhora deitado de lado.",
+    "Sedentário, com obesidade (IMC 33 kg/m²) e tabagista de 20 cigarros por dia. Sem outras doenças. Usa ibuprofeno por conta própria, com alívio parcial. Pai com lombalgia crônica.",
+    "Marcha antálgica, com contratura da musculatura paravertebral. Lasègue positivo a 40° à direita, reflexo aquileu diminuído à direita e força de flexão plantar grau 4. Hipoestesia na borda lateral do pé direito. Sem alteração de esfíncteres nem de sensibilidade perineal. Hemograma e PCR normais. Radiografia lombar: redução do espaço discal L5-S1.",
+    "Ressonância magnética da coluna lombar: protrusão discal posterolateral direita em L5-S1, com extrusão de material do núcleo pulposo e compressão da raiz S1 no recesso lateral."
+   ],
+   "n": "Dor lombar com irradiação abaixo do joelho, Lasègue positivo e déficit neurológico segmentar indicam radiculopatia. A síndrome da cauda equina é a emergência a ser descartada."
+  },
+  {
+   "a": "Abscesso cerebral",
+   "i": [
+    "Mulher, 29 anos, cabeleireira. Há 2 semanas com cefaleia temporal esquerda progressiva, que não melhora com analgésicos, além de febre baixa e vômitos. Ontem teve uma crise convulsiva tônico-clônica e hoje apresenta dificuldade para falar e fraqueza no braço direito.",
+    "Tem otite média crônica supurada à esquerda desde a infância, com otorreia frequente e sem acompanhamento. Sem outras doenças e sem uso de medicações. Não fuma e nega uso de drogas. Vacinação em dia.",
+    "T 38,1 °C, FC 98 bpm, PA 128x80 mmHg. Sonolenta, com afasia e hemiparesia direita grau 4, sem rigidez de nuca. Fundo de olho com borramento de papila. Otorreia purulenta à esquerda. Leucócitos 16.500/mm³ com desvio à esquerda, PCR 92 mg/L, HIV negativo. Punção lombar adiada pelo risco de herniação.",
+    "Ressonância magnética com contraste: lesão temporal esquerda de 3,5 cm com realce em anel fino e edema perilesional, com restrição à difusão no centro. A drenagem estereotáxica retirou pus, e a cultura cresceu Streptococcus do grupo anginosus."
+   ],
+   "n": "Cefaleia, febre e déficit focal, com foco infeccioso contíguo como otite crônica, devem levar à neuroimagem antes da punção lombar. O tratamento combina drenagem e antibioticoterapia prolongada."
+  },
+  {
+   "a": "Hipotireoidismo (tireoidite de Hashimoto)",
+   "i": [
+    "Mulher, 46 anos, secretária. Há cerca de 8 meses com cansaço, sonolência e ganho de 6 kg sem mudança na dieta. Queixa-se também de intolerância ao frio, constipação, pele ressecada, queda de cabelo e ciclos menstruais mais volumosos.",
+    "Tem vitiligo desde os 30 anos. A mãe e uma tia têm doença da tireoide. Não usa medicações, não fuma e bebe raramente. Duas gestações sem intercorrências.",
+    "FC 54 bpm, PA 130x88 mmHg, IMC 29 kg/m². Pele seca e fria, edema periorbitário, voz arrastada e relaxamento lento dos reflexos tendinosos. Tireoide aumentada de forma difusa, firme e indolor. TSH 38 mUI/L, T4 livre 0,4 ng/dL, LDL 168 mg/dL, Hb 11,2 g/dL, CK 280 U/L.",
+    "Anticorpo anti-TPO 1.250 UI/mL (referência < 35). Ultrassonografia: tireoide aumentada, com ecotextura heterogênea e hipoecogênica difusa, sem nódulos dominantes."
+   ],
+   "n": "TSH elevado com T4 livre baixo define o hipotireoidismo primário. Anti-TPO elevado e ultrassonografia difusamente heterogênea apontam para a tireoidite autoimune, causa mais comum em áreas com iodo suficiente."
+  },
+  {
+   "a": "Sarcoidose",
+   "i": [
+    "Homem, 32 anos, negro, motorista de aplicativo. Há 6 semanas com tosse seca, cansaço leve aos esforços, dor e inchaço nos tornozelos. Surgiram nódulos vermelhos e dolorosos nas canelas, com febre baixa intermitente.",
+    "Sem doenças prévias, não fuma e usa apenas analgésicos eventuais. Nunca teve tuberculose nem contato conhecido, e a vacinação está em dia. Sem exposição ocupacional a poeiras. Uma prima teve doença pulmonar semelhante.",
+    "T 37,6 °C, FC 82 bpm, saturação 96% em ar ambiente. Nódulos eritematosos, dolorosos e endurecidos nas regiões pré-tibiais, com edema periarticular de ambos os tornozelos. Ausculta pulmonar normal. Cálcio 10,8 mg/dL, enzima conversora de angiotensina 98 U/L, PCR 28 mg/L, PPD 0 mm. Radiografia de tórax: aumento bilateral e simétrico dos hilos pulmonares.",
+    "Broncoscopia com biópsia transbrônquica e punção de linfonodo por EBUS: granulomas epitelioides não caseosos, sem necrose. Pesquisa de BAAR e cultura para fungos negativas."
+   ],
+   "n": "Eritema nodoso, artrite de tornozelos e linfonodomegalia hilar bilateral formam a síndrome de Löfgren, apresentação aguda e de bom prognóstico. A confirmação exige granulomas não caseosos e exclusão de tuberculose e fungos."
   }
  ]
 }
